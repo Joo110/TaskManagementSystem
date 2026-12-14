@@ -1,0 +1,101 @@
+{
+ "title": "Meetings",
+ "subtitle": "Schedule meetings, record decisions and turn agreed actions into tasks.",
+ "create": "New meeting",
+ "createTitle": "Schedule a meeting",
+ "editTitle": "Edit meeting",
+ "empty": "No meetings",
+ "internal": "Internal meeting",
+ "online": "Online",
+ "organizer": "Organizer",
+ "agenda": "Agenda",
+ "noAgenda": "No agenda added.",
+ "minutes": "Minutes",
+ "attachments": "Attachments",
+ "join": "Join meeting",
+ "cancel": "Cancel meeting",
+ "cancelHint": "All participants will be notified of the cancellation.",
+ "cancelledReason": "Cancellation reason",
+ "complete": "Complete meeting",
+ "completeHint": "Record the minutes and mark who attended.",
+ "attendance": "Attendance",
+ "views": {
+  "calendar": "Calendar",
+  "list": "List"
+ },
+ "fields": {
+  "title": "Meeting title",
+  "description": "Description",
+  "startsAt": "Starts",
+  "endsAt": "Ends",
+  "location": "Location",
+  "meetingUrl": "Meeting link",
+  "organizer": "Organizer",
+  "participants": "Participants",
+  "status": "Status",
+  "project": "Project",
+  "client": "Client"
+ },
+ "filters": {
+  "anyProject": "Any project",
+  "anyClient": "Any client",
+  "onlyMine": "Only my meetings"
+ },
+ "form": {
+  "details": "Meeting details",
+  "detailsHint": "Title and agenda.",
+  "agendaHint": "List the topics to discuss.",
+  "when": "Time & place",
+  "whenHint": "Up to 12 hours; a location or link is required.",
+  "locationPlaceholder": "e.g. Main boardroom",
+  "people": "Participants & links",
+  "peopleHint": "Participants receive a notification and invite."
+ },
+ "rsvp": {
+  "title": "Will you attend?",
+  "current": "Your current reply: {{response}}"
+ },
+ "participants": {
+  "title": "Participants",
+  "count": "{{count}} participants",
+  "add": "Invite participants",
+  "empty": "No participants",
+  "remove": "Remove",
+  "attended": "Attended",
+  "absent": "Absent"
+ },
+ "decisions": {
+  "title": "Decisions",
+  "empty": "No decisions recorded",
+  "placeholder": "Write a decision…"
+ },
+ "actionItems": {
+  "title": "Action items",
+  "add": "Add item",
+  "empty": "No action items",
+  "markDone": "Mark done",
+  "due": "Due {{date}}",
+  "viewTask": "View task",
+  "convert": "Convert to task",
+  "convertTitle": "Convert action item to a task",
+  "name": "Item",
+  "assignee": "Owner",
+  "dueDate": "Due date",
+  "priority": "Priority",
+  "estimate": "Estimated hours"
+ },
+ "validation": {
+  "maxDuration": "A meeting can't exceed 12 hours",
+  "locationOrUrl": "Provide a location or a meeting link"
+ },
+ "messages": {
+  "cancelled": "Meeting cancelled",
+  "completed": "Meeting completed",
+  "participantsAdded": "Participants invited",
+  "participantRemoved": "Participant removed",
+  "responded": "Reply recorded",
+  "decisionAdded": "Decision recorded",
+  "actionAdded": "Action item added",
+  "converted": "Task created from the action item"
+ }
+}

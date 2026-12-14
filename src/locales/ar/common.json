@@ -1,0 +1,38 @@
+{
+  "app": { "name": "نظام إدارة الشركة", "shortName": "إدارة الشركة", "tagline": "تقنية وشبكات" },
+  "actions": {
+    "save": "حفظ", "saveChanges": "حفظ التغييرات", "cancel": "إلغاء", "close": "إغلاق", "confirm": "تأكيد", "edit": "تعديل", "delete": "حذف",
+    "create": "إنشاء", "add": "إضافة", "remove": "إزالة", "view": "عرض", "viewDetails": "عرض التفاصيل", "back": "رجوع", "retry": "إعادة المحاولة",
+    "search": "بحث", "clear": "مسح", "export": "تصدير", "refresh": "تحديث", "archive": "أرشفة", "restore": "استعادة", "activate": "تفعيل",
+    "deactivate": "إيقاف", "assign": "إسناد", "approve": "اعتماد", "reject": "رفض", "submit": "إرسال", "more": "المزيد", "apply": "تطبيق",
+    "change": "تغيير", "open": "فتح", "complete": "إنهاء", "reopen": "إعادة فتح", "download": "تنزيل", "upload": "رفع", "manage": "إدارة"
+  },
+  "states": {
+    "loading": "جارٍ التحميل…", "noResults": "لا توجد نتائج", "noResultsHint": "جرّب تعديل البحث أو عوامل التصفية.", "noData": "لا توجد بيانات",
+    "selected": "محدد", "yes": "نعم", "no": "لا", "none": "لا يوجد", "active": "نشط", "inactive": "غير نشط", "archived": "مؤرشف", "unassigned": "غير مسند",
+    "notSet": "غير محدد", "all": "الكل", "saving": "جارٍ الحفظ…"
+  },
+  "forms": {
+    "required": "حقل مطلوب", "selectPlaceholder": "اختر…", "addMore": "إضافة المزيد…", "optional": "اختياري", "unsavedChanges": "عندك تغييرات ما تم حفظها.",
+    "saved": "تم الحفظ بنجاح", "created": "تم الإنشاء بنجاح", "updated": "تم التحديث بنجاح", "deleted": "تم الحذف بنجاح", "any": "أي قيمة"
+  },
+  "filters": { "title": "التصفية", "reset": "إعادة الضبط", "apply": "عرض النتائج", "from": "من", "to": "إلى", "dateRange": "الفترة", "status": "الحالة" },
+  "pagination": {
+    "range": "{{from}}–{{to}} من أصل {{total}}", "pageSize": "عدد العناصر في الصفحة", "perPage": "{{count}} في الصفحة", "label": "التنقل بين الصفحات",
+    "previous": "الصفحة السابقة", "next": "الصفحة التالية"
+  },
+  "calendar": { "previousMonth": "الشهر السابق", "nextMonth": "الشهر التالي", "today": "اليوم", "more": "+{{count}} أخرى" },
+  "units": { "hoursShort": "س", "minutesShort": "د", "days": "يوم", "hours": "ساعة" },
+  "files": {
+    "dropHint": "اسحب الملفات هنا أو اختر من جهازك", "browse": "اختيار ملفات", "constraints": "الحد الأقصى {{size}} للملف. الأنواع المسموحة: {{types}}",
+    "uploaded": "تم رفع الملف", "deleted": "تم حذف الملف", "invalidType": "نوع الملف غير مسموح", "tooLarge": "حجم الملف أكبر من {{size}}", "empty": "لا توجد مرفقات",
+    "preview": "معاينة", "download": "تنزيل", "deleteTitle": "حذف المرفق", "deleteConfirm": "هل تبي تحذف \"{{name}}\"؟ ما تقدر تتراجع بعد الحذف.",
+    "previewNote": "المعاينة تُعرض من نسخة محمّلة بشكل آمن ولا تكشف مسار التخزين.", "title": "المرفقات"
+  },
+  "fields": {
+    "name": "الاسم", "description": "الوصف", "status": "الحالة", "priority": "الأولوية", "createdAt": "تاريخ الإنشاء", "updatedAt": "آخر تحديث",
+    "notes": "ملاحظات", "employee": "الموظف", "department": "القسم", "team": "الفريق", "project": "المشروع", "client": "العميل", "manager": "المدير",
+    "date": "التاريخ", "from": "من", "to": "إلى", "actions": "الإجراءات", "type": "النوع", "reason": "السبب", "feedback": "الملاحظات", "total": "الإجمالي"
+  },
+  "time": { "lastDays": "آخر {{count}} يوم", "thisMonth": "هذا الشهر", "thisWeek": "هذا الأسبوع" }
+}

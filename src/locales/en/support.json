@@ -1,0 +1,91 @@
+{
+ "title": "IT support",
+ "subtitle": "Support tickets, service levels and resolutions.",
+ "create": "Open ticket",
+ "createTitle": "Open a support ticket",
+ "editTitle": "Edit ticket",
+ "searchPlaceholder": "Search by ticket number or title",
+ "empty": "No tickets",
+ "emptyHint": "Open a ticket when you run into a technical issue.",
+ "changeStatus": "Change status",
+ "assign": "Assign technician",
+ "reassign": "Reassign",
+ "assignHint": "The technician must have the Manage tickets permission.",
+ "resolution": "Resolution",
+ "resolutionHint": "Required when marking the ticket resolved.",
+ "resolveTitle": "Record the resolution",
+ "resolve": "Mark resolved",
+ "attachments": "Attachments",
+ "history": "Ticket history",
+ "noHistory": "No history",
+ "system": "System",
+ "scopes": {
+  "open": "Open",
+  "mine": "My tickets",
+  "assigned": "Assigned to me",
+  "breached": "SLA breached",
+  "all": "All"
+ },
+ "stats": {
+  "open": "Open tickets",
+  "breached": "SLA breached",
+  "assigned": "Assigned to me",
+  "visible": "My tickets",
+  "resolved": "Resolved"
+ },
+ "fields": {
+  "ticket": "Ticket",
+  "title": "Title",
+  "description": "Problem description",
+  "category": "Category",
+  "priority": "Priority",
+  "status": "Status",
+  "technician": "Technician",
+  "sla": "SLA",
+  "createdAt": "Opened",
+  "requester": "Requester",
+  "department": "Department",
+  "relatedEmployee": "Affected employee",
+  "relatedAsset": "Related device"
+ },
+ "filters": {
+  "anyCategory": "Any category",
+  "anyPriority": "Any priority"
+ },
+ "form": {
+  "problem": "The problem",
+  "problemHint": "The clearer the description, the faster the fix.",
+  "descriptionHint": "List the steps that caused the issue and any error messages.",
+  "priorityHint": "Priority sets the response and resolution deadlines.",
+  "priorityEditHint": "Change priority from the ticket page.",
+  "context": "Additional details",
+  "contextHint": "Link the ticket to a department, employee or device."
+ },
+ "sla": {
+  "title": "Service level",
+  "breached": "SLA breached",
+  "met": "Within SLA",
+  "due": "Resolve {{time}}",
+  "responseDue": "Response due",
+  "firstResponse": "First response",
+  "awaiting": "Awaiting response",
+  "resolutionDue": "Resolution due",
+  "resolvedAt": "Resolved",
+  "resolutionTime": "Resolution time",
+  "closedAt": "Closed"
+ },
+ "comments": {
+  "title": "Conversation",
+  "empty": "No replies yet",
+  "internal": "Internal note",
+  "internalLabel": "Internal note",
+  "internalHint": "Visible to support staff only.",
+  "placeholder": "Write a reply…",
+  "send": "Send"
+ },
+ "messages": {
+  "assigned": "Ticket assigned",
+  "priorityChanged": "Priority changed and SLA deadlines updated",
+  "statusChanged": "Ticket status updated"
+ }
+}

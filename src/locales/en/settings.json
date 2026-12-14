@@ -1,0 +1,47 @@
+{
+ "title": "Settings",
+ "subtitle": "Appearance, language and account security.",
+ "appearance": {
+  "title": "Appearance & language",
+  "hint": "Your preferences are saved on this device.",
+  "theme": "Theme",
+  "themeHint": "Choose light, dark, or follow your device.",
+  "light": "Light",
+  "dark": "Dark",
+  "system": "System",
+  "language": "Interface language",
+  "languageHint": "Page direction updates automatically."
+ },
+ "security": {
+  "title": "Password",
+  "hint": "Use a strong password you don't reuse elsewhere.",
+  "change": "Change password",
+  "changed": "Password changed"
+ },
+ "sessions": {
+  "title": "Active sessions",
+  "hint": "Sign out everywhere if you suspect someone used your account.",
+  "logoutAll": "Sign out of all devices",
+  "confirm": "All sessions, including this one, will be ended."
+ },
+ "profile": {
+  "title": "My profile",
+  "subtitle": "Your job details, attendance and balances.",
+  "job": "Job details",
+  "department": "Department",
+  "team": "Team",
+  "manager": "Direct manager",
+  "joined": "Joined",
+  "quickLinks": "Quick links",
+  "access": "Access",
+  "permissionsCount": "You have {{count}} effective permissions",
+  "editNote": "To update your job details, contact HR. You can change your photo and password yourself.",
+  "links": {
+   "tasks": "My tasks",
+   "attendance": "Check in",
+   "timesheet": "My weekly timesheet",
+   "leave": "Leave requests",
+   "security": "Password & sessions"
+  }
+ }
+}

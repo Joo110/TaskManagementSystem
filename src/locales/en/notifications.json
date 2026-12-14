@@ -1,0 +1,7 @@
+{
+  "title": "Notifications", "subtitle": "Every alert about your tasks, projects and requests.", "markAllRead": "Mark all as read", "markRead": "Mark as read",
+  "viewAll": "View all notifications", "empty": "You're all caught up", "emptyHint": "We'll let you know here when something needs your attention.", "unread": "Unread", "open": "Open",
+  "bellLabelUnread": "Notifications, {{count}} unread", "filters": { "all": "All", "unread": "Unread", "read": "Read", "type": "Type" },
+  "markedAll": "{{count}} notifications marked as read", "openRelated": "Open related item",
+  "preferences": { "title": "Notification preferences", "text": "Email delivery is configured on the server; the API doesn't currently offer per-user preferences." }
+}

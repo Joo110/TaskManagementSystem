@@ -1,0 +1,123 @@
+{
+ "title": "Networking & IT assets",
+ "subtitle": "Network devices, servers and workstations, with maintenance and warranties.",
+ "create": "Register asset",
+ "createTitle": "Register an IT asset",
+ "editTitle": "Edit asset",
+ "searchPlaceholder": "Search by name, serial number or IP",
+ "empty": "No assets",
+ "emptyHint": "Register network devices, servers and workstations to track them.",
+ "emptyMine": "No assets are assigned to you.",
+ "unassigned": "Unassigned",
+ "noHistory": "No history",
+ "changeStatus": "Change status",
+ "statusTo": "Change the status to “{{status}}”.",
+ "assign": "Assignment",
+ "assignHint": "Assign the device to an employee or department, or leave both empty to unassign.",
+ "unassignHint": "Leave empty to return the device to stock.",
+ "warrantyActive": "Under warranty",
+ "warrantyExpired": "Warranty expired",
+ "stats": {
+  "total": "Total assets",
+  "inUse": "In use",
+  "maintenance": "Under maintenance",
+  "warranty": "Warranty ends within 90 days"
+ },
+ "fields": {
+  "name": "Asset name",
+  "type": "Type",
+  "serialNumber": "Serial number",
+  "manufacturer": "Manufacturer",
+  "model": "Model",
+  "ipAddress": "IP address",
+  "macAddress": "MAC address",
+  "location": "Location",
+  "assignedTo": "Assigned to",
+  "department": "Department",
+  "status": "Status",
+  "warranty": "Warranty",
+  "purchaseDate": "Purchase date",
+  "warrantyExpiresOn": "Warranty ends",
+  "purchaseCost": "Purchase cost",
+  "notes": "Notes"
+ },
+ "filters": {
+  "anyType": "Any type",
+  "warrantyExpiring": "Warranty ending soon"
+ },
+ "form": {
+  "identity": "Device details",
+  "identityHint": "Name, type, manufacturer and location.",
+  "serialHint": "Must be unique per device.",
+  "locationPlaceholder": "e.g. Server room - 2nd floor",
+  "network": "Network details",
+  "networkHint": "Shown only to authorized users.",
+  "purchase": "Purchase & warranty",
+  "purchaseHint": "Used to track warranty expiry and costs."
+ },
+ "tabs": {
+  "overview": "Overview",
+  "maintenance": "Maintenance",
+  "history": "History",
+  "credentials": "Credentials",
+  "documents": "Documents"
+ },
+ "sections": {
+  "device": "Device details",
+  "assignment": "Assignment",
+  "purchase": "Purchase & warranty"
+ },
+ "maintenance": {
+  "schedule": "Maintenance schedule",
+  "history": "Maintenance history",
+  "add": "Schedule maintenance",
+  "noUpcoming": "Nothing scheduled",
+  "noHistory": "No maintenance history",
+  "scheduledFor": "Scheduled for {{time}}",
+  "start": "Start",
+  "complete": "Complete maintenance",
+  "cancel": "Cancel maintenance",
+  "cancelConfirm": "Cancel this maintenance appointment?",
+  "type": "Maintenance type",
+  "when": "When",
+  "description": "Description",
+  "performedBy": "Performed by",
+  "vendor": "Vendor",
+  "resolution": "Work done",
+  "cost": "Cost"
+ },
+ "credentials": {
+  "title": "Device credentials",
+  "hint": "Encrypted on the server and never stored in the browser.",
+  "audit": "Every reveal is written to the audit trail under your name.",
+  "stored": "Credentials stored",
+  "none": "No credentials stored",
+  "revealed": "Credentials",
+  "copy": "Copy",
+  "copied": "Copied",
+  "copyFailed": "Couldn't copy",
+  "autoHide": "Hidden automatically after 30 seconds.",
+  "reveal": "Reveal credentials",
+  "revealConfirm": "This reveal will be recorded in the audit trail. Continue?",
+  "replace": "Replace credentials",
+  "set": "Save credentials",
+  "clear": "Clear credentials",
+  "clearConfirm": "Clear the stored credentials for this device?",
+  "encrypted": "The value is encrypted before it's saved.",
+  "placeholder": "e.g. admin / ••••••"
+ },
+ "validation": {
+  "ip": "Invalid IP address",
+  "mac": "MAC address must look like AA:BB:CC:DD:EE:FF",
+  "warranty": "Warranty end must be after the purchase date"
+ },
+ "messages": {
+  "assigned": "Assignment updated",
+  "statusChanged": "Status updated",
+  "credentialsSaved": "Credentials updated",
+  "maintenanceScheduled": "Maintenance scheduled",
+  "maintenanceStarted": "Maintenance started",
+  "maintenanceCompleted": "Maintenance completed",
+  "maintenanceCancelled": "Maintenance cancelled"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "title": "Clients",
+ "subtitle": "Client records, contracts, projects and communication history.",
+ "create": "Add client",
+ "createTitle": "New client",
+ "editTitle": "Edit client",
+ "searchPlaceholder": "Search company or contact",
+ "empty": "No clients",
+ "emptyHint": "Add your first client to link projects and contracts.",
+ "includeArchived": "Show archived",
+ "archiveChanged": "Archive status updated",
+ "archiveUseAction": "Use the archive action to archive a client",
+ "archiveTitle": "Archive client",
+ "archiveConfirm": "Archive {{name}}? Clients with open projects can't be archived.",
+ "archivedAt": "Archived on",
+ "noDeadlines": "No upcoming delivery dates",
+ "noProjects": "No projects for this client",
+ "noMeetings": "No linked meetings",
+ "activeContracts": "Active contracts",
+ "noActiveContracts": "No active contracts",
+ "fields": {
+  "companyName": "Company name",
+  "contactPerson": "Contact person",
+  "email": "Email",
+  "phone": "Phone",
+  "address": "Address",
+  "website": "Website",
+  "industry": "Industry",
+  "status": "Status",
+  "notes": "Internal notes",
+  "contact": "Contact",
+  "activeProjects": "Active projects",
+  "projects": "Projects",
+  "contracts": "Contracts"
+ },
+ "form": {
+  "company": "Company details",
+  "companyHint": "Name, industry and relationship status.",
+  "contact": "Contact details",
+  "contactHint": "Main contact and how to reach them.",
+  "internal": "Internal notes",
+  "internalHint": "Never shown to the client.",
+  "industryPlaceholder": "e.g. Banking, Retail, Government"
+ },
+ "tabs": {
+  "overview": "Overview",
+  "projects": "Projects",
+  "contracts": "Contracts & agreements",
+  "meetings": "Meetings",
+  "notes": "Communication log",
+  "documents": "Documents"
+ },
+ "sections": {
+  "contact": "Contact details",
+  "deadlines": "Upcoming delivery dates"
+ },
+ "contracts": {
+  "add": "Add contract",
+  "edit": "Edit contract",
+  "empty": "No contracts",
+  "hint": "Signed contracts and agreements with the client.",
+  "title": "Contract title",
+  "number": "Contract number",
+  "start": "Start date",
+  "end": "End date",
+  "value": "Contract value",
+  "currency": "Currency",
+  "currencyHint": "Three-letter code such as SAR",
+  "currencyFormat": "Enter a three-letter currency code",
+  "period": "Term",
+  "openEnded": "Open-ended"
+ },
+ "notes": {
+  "title": "Communication log & notes",
+  "hint": "Newest first.",
+  "empty": "No notes yet",
+  "add": "Add a note",
+  "content": "Note",
+  "save": "Save note",
+  "added": "Note added"
+ }
+}

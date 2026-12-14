@@ -1,0 +1,52 @@
+{
+ "title": "الفرق",
+ "subtitle": "فرق العمل وقادتها وأعضاؤها وعبء العمل عليها.",
+ "create": "إضافة فريق",
+ "createTitle": "فريق جديد",
+ "editTitle": "تعديل الفريق",
+ "empty": "لا توجد فرق",
+ "emptyHint": "أنشئ فريق داخل قسم نشط.",
+ "statusChanged": "تم تحديث حالة الفريق",
+ "membersAdded": "تمت إضافة الأعضاء",
+ "memberRemoved": "تمت إزالة العضو",
+ "noLeader": "لم يُحدد قائد",
+ "noMembers": "لا يوجد أعضاء",
+ "member": "عضو",
+ "memberRole": "الدور في الفريق",
+ "membersCount": "{{count}} عضو",
+ "addMembers": "إضافة أعضاء",
+ "addMembersHint": "الموظف المضاف ينتقل من فريقه السابق تلقائياً.",
+ "removeMember": "إزالة من الفريق",
+ "removeConfirm": "إزالة {{name}} من فريق {{team}}؟",
+ "departmentHint": "الفريق لازم يتبع قسم نشط.",
+ "deactivateTitle": "إيقاف الفريق",
+ "deactivateConfirm": "إيقاف فريق {{name}}؟ ما يمكن إيقاف فريق عنده مهام مفتوحة.",
+ "fields": {
+  "name": "اسم الفريق",
+  "department": "القسم",
+  "leader": "قائد الفريق",
+  "members": "الأعضاء",
+  "description": "الوصف"
+ },
+ "tabs": {
+  "members": "الأعضاء",
+  "workload": "عبء العمل",
+  "assignments": "المشاريع والمهام"
+ },
+ "workload": {
+  "open": "مهام مفتوحة",
+  "overdue": "متأخرة",
+  "blocked": "متعطلة",
+  "estimated": "ساعات مقدّرة",
+  "perMember": "توزيع المهام على الأعضاء",
+  "toDo": "جديدة",
+  "inProgress": "قيد التنفيذ",
+  "review": "مراجعة واختبار"
+ },
+ "assignments": {
+  "projects": "المشاريع المسندة للفريق",
+  "tasks": "المهام المفتوحة للفريق",
+  "noProjects": "لا توجد مشاريع مسندة",
+  "noTasks": "لا توجد مهام مفتوحة"
+ }
+}

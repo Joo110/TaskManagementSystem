@@ -1,0 +1,52 @@
+{
+ "title": "Teams",
+ "subtitle": "Teams, their leaders, members and workload.",
+ "create": "Add team",
+ "createTitle": "New team",
+ "editTitle": "Edit team",
+ "empty": "No teams",
+ "emptyHint": "Create a team inside an active department.",
+ "statusChanged": "Team status updated",
+ "membersAdded": "Members added",
+ "memberRemoved": "Member removed",
+ "noLeader": "No leader assigned",
+ "noMembers": "No members yet",
+ "member": "Member",
+ "memberRole": "Team role",
+ "membersCount": "{{count}} members",
+ "addMembers": "Add members",
+ "addMembersHint": "Added employees move from their previous team automatically.",
+ "removeMember": "Remove from team",
+ "removeConfirm": "Remove {{name}} from {{team}}?",
+ "departmentHint": "Teams must belong to an active department.",
+ "deactivateTitle": "Deactivate team",
+ "deactivateConfirm": "Deactivate {{name}}? Teams with open tasks can't be deactivated.",
+ "fields": {
+  "name": "Team name",
+  "department": "Department",
+  "leader": "Team leader",
+  "members": "Members",
+  "description": "Description"
+ },
+ "tabs": {
+  "members": "Members",
+  "workload": "Workload",
+  "assignments": "Projects & tasks"
+ },
+ "workload": {
+  "open": "Open tasks",
+  "overdue": "Overdue",
+  "blocked": "Blocked",
+  "estimated": "Estimated hours",
+  "perMember": "Tasks per member",
+  "toDo": "To do",
+  "inProgress": "In progress",
+  "review": "Review & testing"
+ },
+ "assignments": {
+  "projects": "Projects assigned to the team",
+  "tasks": "Open team tasks",
+  "noProjects": "No projects assigned",
+  "noTasks": "No open tasks"
+ }
+}

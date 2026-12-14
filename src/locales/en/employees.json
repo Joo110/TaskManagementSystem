@@ -1,0 +1,120 @@
+{
+ "title": "Employees",
+ "subtitle": "Manage employee records, departments, teams and employment status.",
+ "create": "Add employee",
+ "createTitle": "Add a new employee",
+ "createSubtitle": "Enter the employee's personal and job details.",
+ "editTitle": "Edit employee",
+ "searchPlaceholder": "Search by name, email or employee number",
+ "empty": "No employees found",
+ "emptyHint": "Start by adding your first employee.",
+ "deactivated": "Deactivated",
+ "deactivate": "Deactivate",
+ "activate": "Reactivate",
+ "deactivateTitle": "Deactivate employee",
+ "deactivateConfirm": "{{name}} will be deactivated and their sign-in disabled. You can reactivate them later.",
+ "statusChanged": "Employee status updated",
+ "photoUpdated": "Profile photo updated",
+ "changePhoto": "Change photo",
+ "photoInvalid": "Choose a PNG, JPG, WEBP or GIF image of a reasonable size.",
+ "hasAccount": "Has sign-in account",
+ "noAccount": "No sign-in account",
+ "sensitiveHidden": "Hidden by permissions",
+ "fields": {
+  "fullName": "Full name",
+  "email": "Email",
+  "phone": "Mobile number",
+  "jobTitle": "Job title",
+  "specialization": "Specialization",
+  "department": "Department",
+  "team": "Team",
+  "manager": "Direct manager",
+  "joiningDate": "Joining date",
+  "employmentType": "Employment type",
+  "employmentStatus": "Employment status",
+  "notes": "Notes",
+  "employeeNumber": "Employee no.",
+  "userAccount": "Sign-in account",
+  "deactivatedAt": "Deactivated on"
+ },
+ "filters": {
+  "allDepartments": "All departments",
+  "allStatuses": "All statuses",
+  "allTypes": "All employment types",
+  "account": "Activation",
+  "anyActivity": "Active and deactivated"
+ },
+ "form": {
+  "personal": "Personal details",
+  "personalHint": "Basic contact information.",
+  "job": "Job details",
+  "jobHint": "Title, specialization and employment type.",
+  "organization": "Organization",
+  "organizationHint": "Department, team and direct manager.",
+  "notes": "Internal notes",
+  "notesHint": "Visible only to people allowed to view sensitive data.",
+  "specializationPlaceholder": "e.g. Front-end, Networking",
+  "teamHint": "Pick a department first to see its teams.",
+  "sensitiveHidden": "Sensitive data is hidden by your permissions; anything you type replaces the current value."
+ },
+ "tabs": {
+  "overview": "Overview",
+  "projects": "Projects",
+  "tasks": "Tasks",
+  "workload": "Workload",
+  "history": "Work history",
+  "activity": "Activity",
+  "attendance": "Attendance",
+  "time": "Time",
+  "documents": "Documents",
+  "account": "Account & roles"
+ },
+ "sections": {
+  "profile": "Job profile"
+ },
+ "workload": {
+  "open": "Open tasks",
+  "overdue": "Overdue tasks",
+  "estimated": "Estimated hours",
+  "projects": "Active projects",
+  "byStatus": "Open tasks by status",
+  "logged": "Hours logged on open tasks: {{hours}}",
+  "none": "No open tasks right now",
+  "tasks": "Tasks",
+  "toDo": "To do",
+  "inProgress": "In progress",
+  "inReview": "In review",
+  "testing": "Testing",
+  "blocked": "Blocked"
+ },
+ "projects": {
+  "empty": "Not a member of any project",
+  "name": "Project",
+  "code": "Code",
+  "role": "Role",
+  "manager": "Project manager",
+  "joined": "Joined"
+ },
+ "history": {
+  "empty": "No work history yet",
+  "task": "Task",
+  "estimatedVsActual": "Estimated / actual",
+  "completedAt": "Completed"
+ },
+ "attendance": {
+  "present": "Days present",
+  "late": "Late arrivals",
+  "early": "Early departures",
+  "hours": "Hours worked",
+  "average": "{{hours}} per day on average",
+  "leave": "Approved leave days",
+  "open": "Open sessions"
+ },
+ "time": {
+  "title": "Logged time summary",
+  "range": "{{from}} – {{to}} · Total {{hours}}",
+  "empty": "No time logged in this period",
+  "hours": "Hours",
+  "byProject": "By project"
+ }
+}

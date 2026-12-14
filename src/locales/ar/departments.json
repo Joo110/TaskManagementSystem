@@ -1,0 +1,46 @@
+{
+ "title": "الأقسام",
+ "subtitle": "الهيكل التنظيمي للشركة ومدراء الأقسام وأداؤها.",
+ "create": "إضافة قسم",
+ "createTitle": "قسم جديد",
+ "editTitle": "تعديل القسم",
+ "searchPlaceholder": "ابحث باسم القسم",
+ "empty": "لا توجد أقسام",
+ "emptyHint": "أضف أقسام الشركة لتنظيم الموظفين والفرق.",
+ "noDescription": "بدون وصف",
+ "noManager": "لم يُحدد مدير",
+ "statusChanged": "تم تحديث حالة القسم",
+ "createdOn": "أُنشئ في {{date}}",
+ "noEmployees": "لا يوجد موظفون في هذا القسم",
+ "noTeams": "لا توجد فرق في هذا القسم",
+ "noProjects": "لا توجد مشاريع للقسم",
+ "projectsHint": "تظهر فقط المشاريع المسموح لك برؤيتها.",
+ "deactivateTitle": "إيقاف القسم",
+ "deactivateConfirm": "هل تبي توقف قسم {{name}}؟ ما يمكن إيقاف قسم عنده مشاريع مفتوحة.",
+ "fields": {
+  "name": "اسم القسم",
+  "description": "الوصف",
+  "manager": "مدير القسم"
+ },
+ "stats": {
+  "employees": "الموظفون",
+  "teams": "الفرق",
+  "projects": "مشاريع نشطة"
+ },
+ "tabs": {
+  "employees": "الموظفون",
+  "teams": "الفرق",
+  "projects": "المشاريع",
+  "performance": "الأداء"
+ },
+ "performance": {
+  "completed": "مهام منجزة في الفترة",
+  "onTime": "نسبة الإنجاز في الوقت",
+  "open": "مهام مفتوحة",
+  "overdue": "مهام متأخرة",
+  "hours": "ساعات مسجلة",
+  "activeEmployees": "موظفون نشطون",
+  "activeProjects": "مشاريع نشطة",
+  "completedProjects": "مشاريع مكتملة"
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "EmploymentType": {
+  "FullTime": "Full-time",
+  "PartTime": "Part-time",
+  "Contract": "Contract",
+  "Intern": "Intern",
+  "Freelance": "Freelance"
+ },
+ "EmploymentStatus": {
+  "Probation": "Probation",
+  "Active": "Active",
+  "OnLeave": "On leave",
+  "Suspended": "Suspended",
+  "Resigned": "Resigned",
+  "Terminated": "Terminated"
+ },
+ "Priority": {
+  "Low": "Low",
+  "Medium": "Medium",
+  "High": "High",
+  "Critical": "Urgent"
+ },
+ "ClientStatus": {
+  "Prospect": "Prospect",
+  "Active": "Active",
+  "Inactive": "Inactive",
+  "Archived": "Archived"
+ },
+ "ContractStatus": {
+  "Draft": "Draft",
+  "Active": "Active",
+  "Expired": "Expired",
+  "Terminated": "Terminated"
+ },
+ "ProjectStatus": {
+  "Planning": "Planning",
+  "Active": "In progress",
+  "OnHold": "On hold",
+  "Completed": "Completed",
+  "Cancelled": "Cancelled"
+ },
+ "WorkTaskStatus": {
+  "ToDo": "To do",
+  "InProgress": "In progress",
+  "InReview": "In review",
+  "Testing": "Testing",
+  "Completed": "Completed",
+  "Blocked": "Blocked",
+  "Cancelled": "Cancelled"
+ },
+ "TaskHistoryAction": {
+  "Created": "Created",
+  "Updated": "Updated",
+  "Assigned": "Assigned",
+  "Reassigned": "Reassigned",
+  "Unassigned": "Unassigned",
+  "TeamAssigned": "Assigned to team",
+  "PriorityChanged": "Priority changed",
+  "StatusChanged": "Status changed",
+  "DeadlineChanged": "Deadline changed",
+  "CommentAdded": "Comment added",
+  "AttachmentAdded": "Attachment added",
+  "AttachmentRemoved": "Attachment removed",
+  "SubmittedForReview": "Submitted for review",
+  "ReviewApproved": "Review approved",
+  "ReviewRejected": "Review rejected",
+  "TestingApproved": "Testing approved",
+  "TestingRejected": "Testing rejected",
+  "Completed": "Completed",
+  "Blocked": "Blocked",
+  "Unblocked": "Unblocked",
+  "Cancelled": "Cancelled",
+  "Reopened": "Reopened",
+  "Archived": "Archived",
+  "DependencyAdded": "Dependency added",
+  "DependencyRemoved": "Dependency removed",
+  "CodeLinked": "Code linked",
+  "TimeLogged": "Time logged"
+ },
+ "ReviewStage": {
+  "CodeReview": "Code review",
+  "Testing": "Testing"
+ },
+ "ReviewDecision": {
+  "Approved": "Approved",
+  "Rejected": "Rejected"
+ },
+ "GitProvider": {
+  "GitHub": "GitHub",
+  "GitLab": "GitLab"
+ },
+ "RepositoryConnectionStatus": {
+  "Pending": "Pending sync",
+  "Connected": "Connected",
+  "Failed": "Failed",
+  "Disconnected": "Disconnected"
+ },
+ "PullRequestState": {
+  "Open": "Open",
+  "Closed": "Closed",
+  "Merged": "Merged"
+ },
+ "AttendanceStatus": {
+  "CheckedIn": "Checked in",
+  "Present": "Present",
+  "Late": "Late",
+  "EarlyDeparture": "Early departure",
+  "LateAndEarlyDeparture": "Late & early departure"
+ },
+ "TimeEntrySource": {
+  "Timer": "Timer",
+  "Manual": "Manual"
+ },
+ "TimesheetStatus": {
+  "Draft": "Draft",
+  "Submitted": "Submitted",
+  "Approved": "Approved",
+  "Rejected": "Rejected"
+ },
+ "TimesheetPeriod": {
+  "Daily": "Daily",
+  "Weekly": "Weekly",
+  "Monthly": "Monthly"
+ },
+ "TicketCategory": {
+  "Hardware": "Hardware",
+  "Software": "Software",
+  "Network": "Network",
+  "Internet": "Internet",
+  "Server": "Server",
+  "Security": "Security",
+  "Other": "Other"
+ },
+ "TicketStatus": {
+  "Open": "Open",
+  "Assigned": "Assigned",
+  "InProgress": "In progress",
+  "WaitingForInformation": "Waiting for info",
+  "Resolved": "Resolved",
+  "Closed": "Closed"
+ },
+ "TicketHistoryAction": {
+  "Created": "Ticket opened",
+  "Assigned": "Assigned",
+  "Reassigned": "Reassigned",
+  "PriorityChanged": "Priority changed",
+  "StatusChanged": "Status changed",
+  "CommentAdded": "Comment added",
+  "AttachmentAdded": "Attachment added",
+  "SlaBreached": "SLA breached",
+  "Updated": "Updated"
+ },
+ "AssetType": {
+  "Router": "Router",
+  "Switch": "Switch",
+  "Server": "Server",
+  "Computer": "Desktop computer",
+  "Laptop": "Laptop",
+  "Printer": "Printer",
+  "AccessPoint": "Access point",
+  "Firewall": "Firewall",
+  "Other": "Other equipment"
+ },
+ "AssetStatus": {
+  "InStock": "In stock",
+  "InUse": "In use",
+  "UnderMaintenance": "Under maintenance",
+  "Retired": "Retired",
+  "Lost": "Lost"
+ },
+ "MaintenanceType": {
+  "Maintenance": "Maintenance",
+  "Repair": "Repair",
+  "Inspection": "Inspection"
+ },
+ "MaintenanceStatus": {
+  "Scheduled": "Scheduled",
+  "InProgress": "In progress",
+  "Completed": "Completed",
+  "Cancelled": "Cancelled"
+ },
+ "AssetHistoryAction": {
+  "Registered": "Registered",
+  "Updated": "Updated",
+  "Assigned": "Assigned",
+  "Transferred": "Transferred",
+  "Unassigned": "Unassigned",
+  "MaintenanceScheduled": "Maintenance scheduled",
+  "MaintenanceCompleted": "Maintenance completed",
+  "StatusChanged": "Status changed",
+  "CredentialsUpdated": "Credentials updated"
+ },
+ "MeetingStatus": {
+  "Scheduled": "Scheduled",
+  "Completed": "Held",
+  "Cancelled": "Cancelled"
+ },
+ "ParticipantResponse": {
+  "Pending": "Awaiting reply",
+  "Accepted": "Accepted",
+  "Declined": "Declined",
+  "Tentative": "Tentative"
+ },
+ "ActionItemStatus": {
+  "Open": "Open",
+  "Done": "Done",
+  "ConvertedToTask": "Converted to task"
+ },
+ "LeaveType": {
+  "Annual": "Annual",
+  "Sick": "Sick",
+  "Emergency": "Emergency",
+  "Unpaid": "Unpaid",
+  "Other": "Other"
+ },
+ "LeaveStatus": {
+  "Pending": "Pending approval",
+  "Approved": "Approved",
+  "Rejected": "Rejected",
+  "Cancelled": "Cancelled"
+ },
+ "AttachmentOwnerType": {
+  "Employee": "Employee",
+  "Project": "Project",
+  "Task": "Task",
+  "Client": "Client",
+  "SupportTicket": "Support ticket",
+  "Meeting": "Meeting",
+  "Asset": "IT asset"
+ },
+ "NotificationType": {
+  "TaskAssigned": "Task assigned",
+  "TaskReassigned": "Task reassigned",
+  "DeadlineApproaching": "Deadline approaching",
+  "TaskOverdue": "Task overdue",
+  "TaskSubmittedForReview": "Review requested",
+  "TaskApproved": "Task approved",
+  "TaskRejected": "Task rejected",
+  "NewComment": "New comment",
+  "Mention": "Mention",
+  "ProjectAssignment": "Project assignment",
+  "MeetingScheduled": "Meeting scheduled",
+  "MeetingUpdated": "Meeting updated",
+  "TicketAssigned": "Ticket assigned",
+  "TicketUpdated": "Ticket updated",
+  "LeaveDecision": "Leave decision",
+  "TimesheetDecision": "Timesheet decision",
+  "TaskReadyForTesting": "Ready for testing",
+  "TaskCompleted": "Task completed",
+  "LeaveRequested": "Leave requested",
+  "TimesheetSubmitted": "Timesheet submitted",
+  "TicketSlaBreached": "SLA breached",
+  "MeetingReminder": "Meeting reminder",
+  "General": "General"
+ },
+ "ReportKind": {
+  "EmployeePerformance": "Employee performance",
+  "TaskCompletion": "Task completion",
+  "ProjectPerformance": "Project performance",
+  "Attendance": "Attendance",
+  "TimeTracking": "Time tracking",
+  "DepartmentWorkload": "Department workload",
+  "SupportTickets": "Support tickets",
+  "ItAssets": "IT assets"
+ }
+}

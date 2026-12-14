@@ -1,0 +1,75 @@
+{
+ "title": "Time tracking",
+ "subtitle": "Log time on tasks and submit your weekly timesheet for approval.",
+ "running": "Running",
+ "locked": "In a submitted timesheet",
+ "noEmployeeProfile": "Your account isn't linked to an employee profile.",
+ "timer": {
+  "idle": "No timer running",
+  "idleHint": "Start a timer on a task; the server keeps it even if you refresh the page.",
+  "start": "Start timer",
+  "stop": "Stop timer",
+  "since": "since {{time}}"
+ },
+ "tabs": {
+  "entries": "Time entries",
+  "weekly": "My weekly timesheet",
+  "timesheets": "Submitted timesheets",
+  "approvals": "Timesheet approvals"
+ },
+ "fields": {
+  "date": "Date",
+  "employee": "Employee",
+  "task": "Task",
+  "project": "Project",
+  "duration": "Duration",
+  "source": "Source",
+  "description": "Description",
+  "start": "Start",
+  "end": "End",
+  "period": "Period",
+  "total": "Total",
+  "status": "Status",
+  "submittedAt": "Submitted",
+  "reviewer": "Reviewer"
+ },
+ "filters": {
+  "anyEmployee": "Any employee",
+  "anyProject": "Any project"
+ },
+ "entries": {
+  "add": "Manual entry",
+  "edit": "Edit entry",
+  "hint": "A single entry can be at most 24 hours.",
+  "empty": "No time entries",
+  "maxDuration": "An entry can't exceed 24 hours",
+  "deleteTitle": "Delete entry",
+  "deleteConfirm": "Delete this time entry?"
+ },
+ "weekly": {
+  "title": "Weekly timesheet",
+  "range": "{{from}} – {{to}}",
+  "previous": "Previous week",
+  "next": "Next week",
+  "current": "This week",
+  "submit": "Submit for approval",
+  "resubmit": "Resubmit",
+  "hours": "Hours",
+  "feedbackFrom": "Feedback from {{name}}",
+  "hint": "After submitting, entries are locked until the timesheet is approved or rejected."
+ },
+ "timesheets": {
+  "empty": "No submitted timesheets",
+  "approveTitle": "Approve timesheet",
+  "rejectTitle": "Reject timesheet",
+  "decisionFor": "{{name}} · week of {{from}} · {{hours}}",
+  "feedback": "Feedback (optional)"
+ },
+ "messages": {
+  "timerStarted": "Timer started",
+  "timerStopped": "Timer stopped and time saved",
+  "submitted": "Timesheet submitted",
+  "approved": "Timesheet approved",
+  "rejected": "Timesheet rejected"
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "required": "This field is required", "maxLength": "Maximum {{max}} characters", "email": "Enter a valid email address", "phone": "Enter a valid phone number",
+  "url": "Enter a valid URL starting with http or https", "numberRange": "Enter a number between {{min}} and {{max}}", "passwordLength": "Password must be at least {{min}} characters",
+  "passwordUpper": "Must contain an uppercase letter", "passwordLower": "Must contain a lowercase letter", "passwordDigit": "Must contain a digit",
+  "passwordSymbol": "Must contain a symbol", "passwordMismatch": "Passwords don't match", "passwordSame": "The new password must differ from the current one",
+  "endAfterStart": "End date must be on or after the start date", "endAfterStartTime": "End time must be after the start time",
+  "codeFormat": "Letters, digits and dashes only", "selectAtLeastOne": "Select at least one item", "maxRange": "The period can't exceed {{days}} days"
+}

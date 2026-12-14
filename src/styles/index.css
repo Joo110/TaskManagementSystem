@@ -1,0 +1,267 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #f4f6fa;
+  --surface: #ffffff;
+  --surface-2: #f8f9fc;
+  --surface-3: #eef1f7;
+  --overlay: rgb(15 23 42 / 0.42);
+  --border: #e2e6ee;
+  --border-strong: #cdd3df;
+  --foreground: #131a2a;
+  --muted-foreground: #556074;
+  --subtle-foreground: #7d879b;
+  --primary: #4338ca;
+  --primary-hover: #3730a3;
+  --primary-soft: #eef0ff;
+  --primary-soft-foreground: #3730a3;
+  --primary-foreground: #ffffff;
+  --accent: #0f8f84;
+  --accent-soft: #e5f6f3;
+  --success: #15803d;
+  --success-soft: #e7f6ec;
+  --warning: #b45309;
+  --warning-soft: #fdf2e1;
+  --danger: #c93636;
+  --danger-soft: #fdecec;
+  --info: #2563eb;
+  --info-soft: #e8f0fe;
+  --neutral-soft: #eef1f6;
+  --ring: rgb(67 56 202 / 0.35);
+  --shadow-color: 220 40% 20%;
+  --sidebar: #ffffff;
+  --sidebar-active: #eef0ff;
+  --chart-1: #4f46e5;
+  --chart-2: #0d9488;
+  --chart-3: #2563eb;
+  --chart-4: #d97706;
+  --chart-5: #16a34a;
+  --chart-6: #dc2626;
+  --chart-7: #7c8aa5;
+  --chart-grid: #e7eaf1;
+  --chart-axis: #7d879b;
+}
+
+.dark {
+  --background: #0b1020;
+  --surface: #121829;
+  --surface-2: #161d31;
+  --surface-3: #1e2640;
+  --overlay: rgb(2 6 18 / 0.66);
+  --border: #222b44;
+  --border-strong: #303b5a;
+  --foreground: #e7eaf3;
+  --muted-foreground: #a0a9be;
+  --subtle-foreground: #7480a0;
+  --primary: #8b93fb;
+  --primary-hover: #a6adfc;
+  --primary-soft: rgb(139 147 251 / 0.14);
+  --primary-soft-foreground: #b9bffd;
+  --primary-foreground: #0b1020;
+  --accent: #2dd4bf;
+  --accent-soft: rgb(45 212 191 / 0.13);
+  --success: #4ade80;
+  --success-soft: rgb(74 222 128 / 0.13);
+  --warning: #fbbf24;
+  --warning-soft: rgb(251 191 36 / 0.13);
+  --danger: #f87171;
+  --danger-soft: rgb(248 113 113 / 0.14);
+  --info: #60a5fa;
+  --info-soft: rgb(96 165 250 / 0.14);
+  --neutral-soft: rgb(148 163 184 / 0.13);
+  --ring: rgb(139 147 251 / 0.45);
+  --shadow-color: 228 60% 2%;
+  --sidebar: #0f1425;
+  --sidebar-active: rgb(139 147 251 / 0.14);
+  --chart-1: #8b93fb;
+  --chart-2: #2dd4bf;
+  --chart-3: #60a5fa;
+  --chart-4: #fbbf24;
+  --chart-5: #4ade80;
+  --chart-6: #f87171;
+  --chart-7: #8792b0;
+  --chart-grid: #222b44;
+  --chart-axis: #8792b0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-overlay: var(--overlay);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted-foreground);
+  --color-subtle: var(--subtle-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-soft-foreground: var(--primary-soft-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-neutral-soft: var(--neutral-soft);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-active: var(--sidebar-active);
+  --font-sans: var(--app-font);
+  --radius-card: 14px;
+  --radius-control: 10px;
+  --shadow-card: 0 1px 2px hsl(var(--shadow-color) / 0.05), 0 1px 3px hsl(var(--shadow-color) / 0.04);
+  --shadow-raised: 0 8px 24px -6px hsl(var(--shadow-color) / 0.16), 0 2px 6px hsl(var(--shadow-color) / 0.06);
+  --shadow-overlay: 0 24px 48px -12px hsl(var(--shadow-color) / 0.3);
+  --text-2xs: 0.75rem;
+  --text-2xs--line-height: 1.1rem;
+  --breakpoint-xs: 30rem;
+}
+
+:root {
+  --app-font: 'IBM Plex Sans Arabic', 'Inter Variable', system-ui, sans-serif;
+}
+
+:root[lang='en'] {
+  --app-font: 'Inter Variable', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+
+  :root[lang='ar'] body {
+    line-height: 1.7;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    line-height: 1.35;
+  }
+
+  *,
+  ::before,
+  ::after {
+    border-color: var(--border);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--primary-soft);
+    color: var(--primary-soft-foreground);
+  }
+
+  input[type='date'],
+  input[type='datetime-local'],
+  input[type='time'],
+  input[type='month'] {
+    color-scheme: light;
+  }
+
+  .dark input[type='date'],
+  .dark input[type='datetime-local'],
+  .dark input[type='time'],
+  .dark input[type='month'] {
+    color-scheme: dark;
+  }
+}
+
+@layer components {
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+  }
+
+  .skeleton {
+    background: linear-gradient(90deg, var(--surface-3) 0%, var(--surface-2) 50%, var(--surface-3) 100%);
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 1.4s ease-in-out infinite;
+  }
+}
+
+@keyframes skeleton-shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes slide-in-start {
+  from {
+    transform: translateX(var(--drawer-from, 100%));
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 160ms ease-out;
+}
+
+.animate-pop-in {
+  animation: pop-in 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.animate-drawer {
+  animation: slide-in-start 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}

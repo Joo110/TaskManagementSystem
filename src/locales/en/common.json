@@ -1,0 +1,38 @@
+{
+  "app": { "name": "Company Management System", "shortName": "Company Hub", "tagline": "Software & Networking" },
+  "actions": {
+    "save": "Save", "saveChanges": "Save changes", "cancel": "Cancel", "close": "Close", "confirm": "Confirm", "edit": "Edit", "delete": "Delete",
+    "create": "Create", "add": "Add", "remove": "Remove", "view": "View", "viewDetails": "View details", "back": "Back", "retry": "Try again",
+    "search": "Search", "clear": "Clear", "export": "Export", "refresh": "Refresh", "archive": "Archive", "restore": "Restore", "activate": "Activate",
+    "deactivate": "Deactivate", "assign": "Assign", "approve": "Approve", "reject": "Reject", "submit": "Submit", "more": "More", "apply": "Apply",
+    "change": "Change", "open": "Open", "complete": "Complete", "reopen": "Reopen", "download": "Download", "upload": "Upload", "manage": "Manage"
+  },
+  "states": {
+    "loading": "Loading…", "noResults": "No results", "noResultsHint": "Try adjusting your search or filters.", "noData": "No data yet",
+    "selected": "Selected", "yes": "Yes", "no": "No", "none": "None", "active": "Active", "inactive": "Inactive", "archived": "Archived", "unassigned": "Unassigned",
+    "notSet": "Not set", "all": "All", "saving": "Saving…"
+  },
+  "forms": {
+    "required": "Required field", "selectPlaceholder": "Select…", "addMore": "Add more…", "optional": "Optional", "unsavedChanges": "You have unsaved changes.",
+    "saved": "Saved successfully", "created": "Created successfully", "updated": "Updated successfully", "deleted": "Deleted successfully", "any": "Any"
+  },
+  "filters": { "title": "Filters", "reset": "Reset", "apply": "Show results", "from": "From", "to": "To", "dateRange": "Period", "status": "Status" },
+  "pagination": {
+    "range": "{{from}}–{{to}} of {{total}}", "pageSize": "Items per page", "perPage": "{{count}} per page", "label": "Pagination",
+    "previous": "Previous page", "next": "Next page"
+  },
+  "calendar": { "previousMonth": "Previous month", "nextMonth": "Next month", "today": "Today", "more": "+{{count}} more" },
+  "units": { "hoursShort": "h", "minutesShort": "m", "days": "days", "hours": "hours" },
+  "files": {
+    "dropHint": "Drag files here or browse from your device", "browse": "Browse files", "constraints": "Up to {{size}} per file. Allowed types: {{types}}",
+    "uploaded": "File uploaded", "deleted": "File deleted", "invalidType": "File type not allowed", "tooLarge": "File is larger than {{size}}", "empty": "No attachments yet",
+    "preview": "Preview", "download": "Download", "deleteTitle": "Delete attachment", "deleteConfirm": "Delete \"{{name}}\"? This can't be undone.",
+    "previewNote": "Previews are rendered from a securely downloaded copy and never expose storage paths.", "title": "Attachments"
+  },
+  "fields": {
+    "name": "Name", "description": "Description", "status": "Status", "priority": "Priority", "createdAt": "Created", "updatedAt": "Last updated",
+    "notes": "Notes", "employee": "Employee", "department": "Department", "team": "Team", "project": "Project", "client": "Client", "manager": "Manager",
+    "date": "Date", "from": "From", "to": "To", "actions": "Actions", "type": "Type", "reason": "Reason", "feedback": "Feedback", "total": "Total"
+  },
+  "time": { "lastDays": "Last {{count}} days", "thisMonth": "This month", "thisWeek": "This week" }
+}

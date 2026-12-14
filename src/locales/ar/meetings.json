@@ -1,0 +1,101 @@
+{
+ "title": "الاجتماعات",
+ "subtitle": "جدولة الاجتماعات وتوثيق القرارات وتحويل المهام المتفق عليها.",
+ "create": "اجتماع جديد",
+ "createTitle": "جدولة اجتماع",
+ "editTitle": "تعديل الاجتماع",
+ "empty": "لا توجد اجتماعات",
+ "internal": "اجتماع داخلي",
+ "online": "عن بُعد",
+ "organizer": "المنظّم",
+ "agenda": "جدول الأعمال",
+ "noAgenda": "لم يُضف جدول أعمال.",
+ "minutes": "محضر الاجتماع",
+ "attachments": "المرفقات",
+ "join": "الانضمام للاجتماع",
+ "cancel": "إلغاء الاجتماع",
+ "cancelHint": "بيوصل إشعار بالإلغاء لكل المشاركين.",
+ "cancelledReason": "سبب الإلغاء",
+ "complete": "إنهاء الاجتماع",
+ "completeHint": "سجّل المحضر وحدد الحضور.",
+ "attendance": "الحضور",
+ "views": {
+  "calendar": "تقويم",
+  "list": "قائمة"
+ },
+ "fields": {
+  "title": "عنوان الاجتماع",
+  "description": "الوصف",
+  "startsAt": "يبدأ",
+  "endsAt": "ينتهي",
+  "location": "المكان",
+  "meetingUrl": "رابط الاجتماع",
+  "organizer": "المنظّم",
+  "participants": "المشاركون",
+  "status": "الحالة",
+  "project": "المشروع",
+  "client": "العميل"
+ },
+ "filters": {
+  "anyProject": "كل المشاريع",
+  "anyClient": "كل العملاء",
+  "onlyMine": "اجتماعاتي فقط"
+ },
+ "form": {
+  "details": "تفاصيل الاجتماع",
+  "detailsHint": "العنوان وجدول الأعمال.",
+  "agendaHint": "اكتب النقاط اللي بيتم مناقشتها.",
+  "when": "الموعد والمكان",
+  "whenHint": "المدة القصوى 12 ساعة، ويلزم مكان أو رابط.",
+  "locationPlaceholder": "مثال: قاعة الاجتماعات الرئيسية",
+  "people": "المشاركون والارتباطات",
+  "peopleHint": "يوصل المشاركين إشعار ودعوة."
+ },
+ "rsvp": {
+  "title": "هل بتحضر؟",
+  "current": "ردك الحالي: {{response}}"
+ },
+ "participants": {
+  "title": "المشاركون",
+  "count": "{{count}} مشارك",
+  "add": "دعوة مشاركين",
+  "empty": "لا يوجد مشاركون",
+  "remove": "إزالة",
+  "attended": "حضر",
+  "absent": "لم يحضر"
+ },
+ "decisions": {
+  "title": "القرارات",
+  "empty": "لم تُسجّل قرارات",
+  "placeholder": "اكتب قرار…"
+ },
+ "actionItems": {
+  "title": "المهام المتفق عليها",
+  "add": "إضافة بند",
+  "empty": "لا توجد بنود",
+  "markDone": "تحديد كمنجز",
+  "due": "الاستحقاق {{date}}",
+  "viewTask": "عرض المهمة",
+  "convert": "تحويل لمهمة",
+  "convertTitle": "تحويل البند إلى مهمة",
+  "name": "البند",
+  "assignee": "المسؤول",
+  "dueDate": "تاريخ الاستحقاق",
+  "priority": "الأولوية",
+  "estimate": "الساعات المقدّرة"
+ },
+ "validation": {
+  "maxDuration": "الاجتماع ما يتجاوز 12 ساعة",
+  "locationOrUrl": "حدد مكان الاجتماع أو رابط الاجتماع"
+ },
+ "messages": {
+  "cancelled": "تم إلغاء الاجتماع",
+  "completed": "تم إنهاء الاجتماع",
+  "participantsAdded": "تمت دعوة المشاركين",
+  "participantRemoved": "تمت إزالة المشارك",
+  "responded": "تم تسجيل ردك",
+  "decisionAdded": "تم تسجيل القرار",
+  "actionAdded": "تمت إضافة البند",
+  "converted": "تم إنشاء مهمة من البند"
+ }
+}

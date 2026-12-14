@@ -1,0 +1,78 @@
+{
+ "title": "Reports",
+ "subtitle": "Performance, attendance, time, support and asset reports with CSV export.",
+ "export": "Export CSV",
+ "exported": "Report downloaded",
+ "empty": "No data for this report",
+ "behind": "Behind",
+ "month": "Month",
+ "note": "All figures are computed live from system data according to your permissions.",
+ "tabs": {
+  "employees": "Employee performance",
+  "tasks": "Task completion",
+  "projects": "Project performance",
+  "attendance": "Attendance",
+  "time": "Time tracking",
+  "workload": "Workload",
+  "support": "Support",
+  "assets": "IT assets"
+ },
+ "cols": {
+  "employee": "Employee",
+  "assigned": "Assigned",
+  "completed": "Completed",
+  "onTime": "On time",
+  "overdue": "Overdue",
+  "rejections": "Review / testing rejections",
+  "logged": "Logged hours",
+  "estimateAccuracy": "Estimated / actual",
+  "date": "Date",
+  "project": "Project",
+  "status": "Status",
+  "progress": "Progress",
+  "tasks": "Tasks",
+  "hours": "Hours",
+  "budget": "Cost / budget",
+  "due": "Due",
+  "department": "Department"
+ },
+ "tasks": {
+  "trend": "Tasks created and completed per day",
+  "created": "Created",
+  "completed": "Completed"
+ },
+ "attendance": {
+  "title": "Attendance report {{month}}",
+  "workingDays": "Working days: {{count}}",
+  "present": "Days present",
+  "late": "Late arrivals",
+  "early": "Early departures",
+  "leave": "Leave days"
+ },
+ "time": {
+  "chart": "Hours by employee",
+  "entries": "Entries",
+  "tasks": "Tasks"
+ },
+ "workload": {
+  "employees": "Active employees",
+  "open": "Open tasks",
+  "average": "Avg. tasks per employee",
+  "hours": "Estimated hours"
+ },
+ "support": {
+  "category": "Category",
+  "priority": "Priority",
+  "created": "Opened in period",
+  "resolved": "Resolved",
+  "open": "Currently open",
+  "breached": "SLA breached",
+  "average": "Avg. resolution time"
+ },
+ "assets": {
+  "type": "Type",
+  "count": "Count",
+  "warranty": "Warranty ends within 90 days",
+  "cost": "Total cost"
+ }
+}

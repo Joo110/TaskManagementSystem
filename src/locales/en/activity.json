@@ -1,0 +1,28 @@
+{
+ "title": "Activity logs",
+ "subtitle": "A complete, read-only audit trail of every change in the system.",
+ "empty": "No activity yet",
+ "system": "System",
+ "detailsTitle": "Activity details",
+ "changes": "Changes",
+ "noChanges": "No change details for this entry",
+ "field": "Field",
+ "before": "Before",
+ "after": "After",
+ "correlation": "Request ID",
+ "readOnly": "Audit records are read-only and can't be edited or deleted.",
+ "columns": {
+  "user": "User",
+  "action": "Action",
+  "entity": "Item",
+  "time": "Time",
+  "ip": "IP address",
+  "description": "Description"
+ },
+ "filters": {
+  "action": "Action",
+  "entityType": "Item type",
+  "entityId": "Item ID",
+  "employee": "Employee"
+ }
+}

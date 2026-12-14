@@ -1,0 +1,91 @@
+{
+ "title": "الدعم الفني",
+ "subtitle": "تذاكر الدعم الفني ومستويات الخدمة ومتابعة الحلول.",
+ "create": "فتح تذكرة",
+ "createTitle": "فتح تذكرة دعم",
+ "editTitle": "تعديل التذكرة",
+ "searchPlaceholder": "ابحث برقم التذكرة أو عنوانها",
+ "empty": "لا توجد تذاكر",
+ "emptyHint": "افتح تذكرة عند وجود مشكلة تقنية.",
+ "changeStatus": "تغيير الحالة",
+ "assign": "إسناد لفني",
+ "reassign": "إعادة الإسناد",
+ "assignHint": "لازم يكون الفني لديه صلاحية معالجة التذاكر.",
+ "resolution": "تفاصيل الحل",
+ "resolutionHint": "مطلوب عند تحويل التذكرة إلى «محلولة».",
+ "resolveTitle": "تسجيل حل التذكرة",
+ "resolve": "تحديد كمحلولة",
+ "attachments": "المرفقات",
+ "history": "سجل التذكرة",
+ "noHistory": "لا يوجد سجل",
+ "system": "النظام",
+ "scopes": {
+  "open": "المفتوحة",
+  "mine": "تذاكري",
+  "assigned": "المسندة لي",
+  "breached": "تجاوزت SLA",
+  "all": "الكل"
+ },
+ "stats": {
+  "open": "تذاكر مفتوحة",
+  "breached": "تجاوزت وقت الخدمة",
+  "assigned": "مسندة لي",
+  "visible": "تذاكري",
+  "resolved": "محلولة"
+ },
+ "fields": {
+  "ticket": "التذكرة",
+  "title": "العنوان",
+  "description": "وصف المشكلة",
+  "category": "التصنيف",
+  "priority": "الأولوية",
+  "status": "الحالة",
+  "technician": "الفني",
+  "sla": "وقت الخدمة",
+  "createdAt": "تاريخ الفتح",
+  "requester": "مقدّم الطلب",
+  "department": "القسم",
+  "relatedEmployee": "الموظف المعني",
+  "relatedAsset": "الجهاز المرتبط"
+ },
+ "filters": {
+  "anyCategory": "كل التصنيفات",
+  "anyPriority": "كل الأولويات"
+ },
+ "form": {
+  "problem": "وصف المشكلة",
+  "problemHint": "كل ما كان الوصف أوضح كان الحل أسرع.",
+  "descriptionHint": "اذكر الخطوات اللي سببت المشكلة ورسائل الخطأ إن وجدت.",
+  "priorityHint": "الأولوية تحدد مواعيد الاستجابة والحل.",
+  "priorityEditHint": "غيّر الأولوية من صفحة التذكرة.",
+  "context": "تفاصيل إضافية",
+  "contextHint": "اربط التذكرة بالقسم أو الموظف أو الجهاز."
+ },
+ "sla": {
+  "title": "اتفاقية مستوى الخدمة",
+  "breached": "تجاوزت SLA",
+  "met": "ضمن SLA",
+  "due": "الحل {{time}}",
+  "responseDue": "موعد الاستجابة",
+  "firstResponse": "أول استجابة",
+  "awaiting": "بانتظار الاستجابة",
+  "resolutionDue": "موعد الحل",
+  "resolvedAt": "تاريخ الحل",
+  "resolutionTime": "مدة الحل",
+  "closedAt": "تاريخ الإغلاق"
+ },
+ "comments": {
+  "title": "المحادثة",
+  "empty": "لا توجد ردود",
+  "internal": "ملاحظة داخلية",
+  "internalLabel": "ملاحظة داخلية",
+  "internalHint": "تظهر لفريق الدعم فقط.",
+  "placeholder": "اكتب ردك…",
+  "send": "إرسال"
+ },
+ "messages": {
+  "assigned": "تم إسناد التذكرة",
+  "priorityChanged": "تم تغيير الأولوية وتحديث مواعيد SLA",
+  "statusChanged": "تم تحديث حالة التذكرة"
+ }
+}

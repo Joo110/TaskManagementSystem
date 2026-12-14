@@ -1,0 +1,195 @@
+{
+ "title": "Tasks",
+ "subtitle": "Follow work from development through review and testing to completion.",
+ "create": "New task",
+ "createTitle": "Create task",
+ "editTitle": "Edit task",
+ "searchPlaceholder": "Search by title or key",
+ "empty": "No tasks",
+ "overdue": "Overdue",
+ "subtaskCount": "{{count}} subtasks",
+ "noDescription": "No description for this task.",
+ "noActions": "No actions are available to you on this task right now.",
+ "attachments": "Attachments",
+ "archive": "Archive task",
+ "archiveTitle": "Archive task",
+ "archiveConfirm": "Archive {{key}} and its subtasks?",
+ "views": {
+  "list": "List",
+  "board": "Board",
+  "calendar": "Calendar"
+ },
+ "scopes": {
+  "all": "All tasks",
+  "mine": "My tasks",
+  "review": "Awaiting my review",
+  "testing": "Awaiting testing",
+  "overdue": "Overdue",
+  "blocked": "Blocked"
+ },
+ "filters": {
+  "anyProject": "Any project",
+  "anyAssignee": "Any assignee",
+  "anyPriority": "Any priority",
+  "anyStatus": "Any status"
+ },
+ "fields": {
+  "title": "Title",
+  "description": "Description",
+  "project": "Project",
+  "parentTask": "Parent task",
+  "assignee": "Assignee",
+  "team": "Team",
+  "priority": "Priority",
+  "status": "Status",
+  "startDate": "Start date",
+  "dueDate": "Due date",
+  "estimatedHours": "Estimated hours",
+  "estimatedVsActual": "Estimated / actual",
+  "completion": "Completion",
+  "progress": "Progress",
+  "completedAt": "Completed",
+  "createdBy": "Created by",
+  "dependencies": "Depends on"
+ },
+ "form": {
+  "placement": "Project",
+  "placementHint": "Pick the project; optionally make it a subtask.",
+  "parentHint": "Optional, to create a subtask.",
+  "details": "Task details",
+  "detailsHint": "Title, description, priority and estimate.",
+  "descriptionHint": "Mention a key like TASK-12 in commit messages to link code automatically.",
+  "assignment": "Assignment",
+  "assignmentHint": "The assignee must be a project member.",
+  "teamHint": "The team must be assigned to the project.",
+  "schedule": "Schedule",
+  "scheduleHint": "Start, due date and dependencies.",
+  "dependenciesHint": "The task can't start until the tasks it depends on are completed.",
+  "completionHint": "0 to 99; it reaches 100 only when completed through the workflow."
+ },
+ "validation": {
+  "dueAfterStart": "The due date must be on or after the start date"
+ },
+ "actions": {
+  "start": "Start work",
+  "submit-review": "Submit for review",
+  "move-to-todo": "Move back to to-do",
+  "approve-review": "Approve review",
+  "reject-review": "Reject review",
+  "approve-testing": "Approve testing",
+  "reject-testing": "Reject testing",
+  "complete": "Complete task",
+  "unblock": "Unblock",
+  "block": "Mark as blocked",
+  "reopen": "Reopen",
+  "cancel": "Cancel task",
+  "update": "Edit",
+  "assign": "Assign"
+ },
+ "workflow": {
+  "success": {
+   "start": "Work started",
+   "move-to-todo": "Moved back to to-do",
+   "submit-review": "Submitted for review",
+   "approve-review": "Review approved; moved to testing",
+   "reject-review": "Review rejected",
+   "approve-testing": "Testing approved",
+   "reject-testing": "Testing rejected",
+   "complete": "Task completed",
+   "block": "Task marked as blocked",
+   "unblock": "Task unblocked",
+   "cancel": "Task cancelled",
+   "reopen": "Task reopened"
+  }
+ },
+ "dialog": {
+  "notes": "Notes for the reviewer",
+  "feedback": "Feedback",
+  "reason": "Reason",
+  "returnTo": "Return the task to",
+  "completeNow": "Complete the task now",
+  "completeNowHint": "Requires the Complete tasks permission.",
+  "descriptions": {
+   "submit-review": "{{task}} moves to “In review” and reviewers are notified. All subtasks must be finished.",
+   "approve-review": "{{task}} moves to testing and QA is notified.",
+   "reject-review": "Explain clearly why so the assignee can address it.",
+   "approve-testing": "Record QA approval for {{task}}.",
+   "reject-testing": "Describe the issues found during testing.",
+   "block": "Explain why {{task}} is blocked so the team can help.",
+   "cancel": "Cancelling {{task}} stops work on it. You can reopen it later.",
+   "complete": "{{task}} will be closed as completed.",
+   "reopen": "{{task}} returns to the to-do list."
+  }
+ },
+ "board": {
+  "hint": "Drag a card to another column to change its status. Permissions and workflow rules are checked first.",
+  "emptyColumn": "No tasks",
+  "more": "+{{count}} more tasks",
+  "notAllowed": "Transition not allowed",
+  "notAllowedHint": "The workflow or your permissions don't allow moving this task to that column."
+ },
+ "calendar": {
+  "count": "{{count}} tasks with a due date",
+  "truncated": "Showing {{shown}} of {{total}} tasks; use filters to narrow results"
+ },
+ "subtasks": {
+  "title": "Subtasks",
+  "progress": "{{done}} of {{total}} completed",
+  "add": "Subtask",
+  "empty": "No subtasks"
+ },
+ "dependencies": {
+  "title": "Dependencies",
+  "hint": "Tasks linked to this one.",
+  "add": "Add dependency",
+  "addHint": "Pick a task from the same project. Circular dependencies are rejected.",
+  "dependsOn": "Depends on",
+  "blocks": "Blocks",
+  "none": "None",
+  "remove": "Remove dependency",
+  "blocking": "Not completed"
+ },
+ "reviews": {
+  "title": "Review & testing",
+  "blockReason": "Blocked because"
+ },
+ "code": {
+  "title": "Linked code",
+  "open": "Open in repository",
+  "hint": "Linked automatically when the task key appears in commits and pull requests."
+ },
+ "comments": {
+  "title": "Comments",
+  "count": "{{count}} comments",
+  "empty": "No comments yet",
+  "edited": "edited",
+  "deleted": "This comment was deleted",
+  "placeholder": "Write a comment… (Ctrl+Enter to send)",
+  "mention": "Mention a colleague",
+  "mentionPlaceholder": "Pick colleagues",
+  "send": "Post comment",
+  "deleteTitle": "Delete comment",
+  "deleteConfirm": "Delete this comment?"
+ },
+ "timer": {
+  "title": "Time tracking",
+  "logged": "Logged time: {{hours}}",
+  "start": "Start timer",
+  "stop": "Stop timer",
+  "runningElsewhere": "You have a timer running on {{task}}",
+  "switchHint": "Your timer on {{task}} will stop automatically.",
+  "notePlaceholder": "Short description of the work (optional)"
+ },
+ "history": {
+  "title": "Task history",
+  "empty": "No history",
+  "system": "System"
+ },
+ "messages": {
+  "assigned": "Assignee updated",
+  "teamAssigned": "Team updated",
+  "archived": "Task archived",
+  "dependencyAdded": "Dependency added",
+  "dependencyRemoved": "Dependency removed"
+ }
+}

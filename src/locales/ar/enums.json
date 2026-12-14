@@ -1,0 +1,266 @@
+{
+ "EmploymentType": {
+  "FullTime": "دوام كامل",
+  "PartTime": "دوام جزئي",
+  "Contract": "عقد",
+  "Intern": "متدرب",
+  "Freelance": "عمل حر"
+ },
+ "EmploymentStatus": {
+  "Probation": "فترة تجربة",
+  "Active": "على رأس العمل",
+  "OnLeave": "في إجازة",
+  "Suspended": "موقوف",
+  "Resigned": "مستقيل",
+  "Terminated": "منتهية خدمته"
+ },
+ "Priority": {
+  "Low": "منخفضة",
+  "Medium": "متوسطة",
+  "High": "عالية",
+  "Critical": "عاجلة"
+ },
+ "ClientStatus": {
+  "Prospect": "عميل محتمل",
+  "Active": "نشط",
+  "Inactive": "غير نشط",
+  "Archived": "مؤرشف"
+ },
+ "ContractStatus": {
+  "Draft": "مسودة",
+  "Active": "ساري",
+  "Expired": "منتهي",
+  "Terminated": "ملغي"
+ },
+ "ProjectStatus": {
+  "Planning": "قيد التخطيط",
+  "Active": "قيد التنفيذ",
+  "OnHold": "متوقف مؤقتاً",
+  "Completed": "مكتمل",
+  "Cancelled": "ملغي"
+ },
+ "WorkTaskStatus": {
+  "ToDo": "جديدة",
+  "InProgress": "قيد التنفيذ",
+  "InReview": "بانتظار المراجعة",
+  "Testing": "قيد الاختبار",
+  "Completed": "مكتملة",
+  "Blocked": "متعطلة",
+  "Cancelled": "ملغاة"
+ },
+ "TaskHistoryAction": {
+  "Created": "أُنشئت المهمة",
+  "Updated": "عُدّلت البيانات",
+  "Assigned": "أُسندت",
+  "Reassigned": "أُعيد إسنادها",
+  "Unassigned": "أُلغي الإسناد",
+  "TeamAssigned": "أُسندت لفريق",
+  "PriorityChanged": "تغيّرت الأولوية",
+  "StatusChanged": "تغيّرت الحالة",
+  "DeadlineChanged": "تغيّر الموعد النهائي",
+  "CommentAdded": "أُضيف تعليق",
+  "AttachmentAdded": "أُضيف مرفق",
+  "AttachmentRemoved": "حُذف مرفق",
+  "SubmittedForReview": "أُرسلت للمراجعة",
+  "ReviewApproved": "اعتُمدت المراجعة",
+  "ReviewRejected": "رُفضت المراجعة",
+  "TestingApproved": "اعتُمد الاختبار",
+  "TestingRejected": "رُفض الاختبار",
+  "Completed": "اكتملت",
+  "Blocked": "تعطلت",
+  "Unblocked": "زال التعطل",
+  "Cancelled": "أُلغيت",
+  "Reopened": "أُعيد فتحها",
+  "Archived": "أُرشفت",
+  "DependencyAdded": "أُضيف اعتماد",
+  "DependencyRemoved": "أُزيل اعتماد",
+  "CodeLinked": "رُبطت بكود",
+  "TimeLogged": "سُجّل وقت"
+ },
+ "ReviewStage": {
+  "CodeReview": "مراجعة الكود",
+  "Testing": "الاختبار"
+ },
+ "ReviewDecision": {
+  "Approved": "معتمد",
+  "Rejected": "مرفوض"
+ },
+ "GitProvider": {
+  "GitHub": "GitHub",
+  "GitLab": "GitLab"
+ },
+ "RepositoryConnectionStatus": {
+  "Pending": "بانتظار المزامنة",
+  "Connected": "متصل",
+  "Failed": "فشل الاتصال",
+  "Disconnected": "مفصول"
+ },
+ "PullRequestState": {
+  "Open": "مفتوح",
+  "Closed": "مغلق",
+  "Merged": "مدموج"
+ },
+ "AttendanceStatus": {
+  "CheckedIn": "داخل الدوام",
+  "Present": "حاضر",
+  "Late": "متأخر",
+  "EarlyDeparture": "انصراف مبكر",
+  "LateAndEarlyDeparture": "تأخر وانصراف مبكر"
+ },
+ "TimeEntrySource": {
+  "Timer": "المؤقت",
+  "Manual": "إدخال يدوي"
+ },
+ "TimesheetStatus": {
+  "Draft": "مسودة",
+  "Submitted": "مُرسل للاعتماد",
+  "Approved": "معتمد",
+  "Rejected": "مرفوض"
+ },
+ "TimesheetPeriod": {
+  "Daily": "يومي",
+  "Weekly": "أسبوعي",
+  "Monthly": "شهري"
+ },
+ "TicketCategory": {
+  "Hardware": "أجهزة",
+  "Software": "برمجيات",
+  "Network": "شبكة",
+  "Internet": "إنترنت",
+  "Server": "خوادم",
+  "Security": "أمن المعلومات",
+  "Other": "أخرى"
+ },
+ "TicketStatus": {
+  "Open": "مفتوحة",
+  "Assigned": "مسندة",
+  "InProgress": "قيد المعالجة",
+  "WaitingForInformation": "بانتظار معلومات",
+  "Resolved": "محلولة",
+  "Closed": "مغلقة"
+ },
+ "TicketHistoryAction": {
+  "Created": "فُتحت التذكرة",
+  "Assigned": "أُسندت لفني",
+  "Reassigned": "أُعيد إسنادها",
+  "PriorityChanged": "تغيّرت الأولوية",
+  "StatusChanged": "تغيّرت الحالة",
+  "CommentAdded": "أُضيف تعليق",
+  "AttachmentAdded": "أُضيف مرفق",
+  "SlaBreached": "تجاوزت اتفاقية مستوى الخدمة",
+  "Updated": "عُدّلت البيانات"
+ },
+ "AssetType": {
+  "Router": "راوتر",
+  "Switch": "سويتش",
+  "Server": "خادم",
+  "Computer": "جهاز مكتبي",
+  "Laptop": "لابتوب",
+  "Printer": "طابعة",
+  "AccessPoint": "نقطة وصول",
+  "Firewall": "جدار حماية",
+  "Other": "معدات أخرى"
+ },
+ "AssetStatus": {
+  "InStock": "في المخزون",
+  "InUse": "قيد الاستخدام",
+  "UnderMaintenance": "تحت الصيانة",
+  "Retired": "خارج الخدمة",
+  "Lost": "مفقود"
+ },
+ "MaintenanceType": {
+  "Maintenance": "صيانة دورية",
+  "Repair": "إصلاح",
+  "Inspection": "فحص"
+ },
+ "MaintenanceStatus": {
+  "Scheduled": "مجدولة",
+  "InProgress": "قيد التنفيذ",
+  "Completed": "مكتملة",
+  "Cancelled": "ملغاة"
+ },
+ "AssetHistoryAction": {
+  "Registered": "سُجّل الأصل",
+  "Updated": "عُدّلت البيانات",
+  "Assigned": "أُسند",
+  "Transferred": "نُقل",
+  "Unassigned": "أُلغي الإسناد",
+  "MaintenanceScheduled": "جُدولت صيانة",
+  "MaintenanceCompleted": "اكتملت صيانة",
+  "StatusChanged": "تغيّرت الحالة",
+  "CredentialsUpdated": "حُدّثت بيانات الدخول"
+ },
+ "MeetingStatus": {
+  "Scheduled": "مجدول",
+  "Completed": "منعقد",
+  "Cancelled": "ملغي"
+ },
+ "ParticipantResponse": {
+  "Pending": "بانتظار الرد",
+  "Accepted": "مقبول",
+  "Declined": "معتذر",
+  "Tentative": "مبدئي"
+ },
+ "ActionItemStatus": {
+  "Open": "مفتوح",
+  "Done": "منجز",
+  "ConvertedToTask": "تحوّل إلى مهمة"
+ },
+ "LeaveType": {
+  "Annual": "سنوية",
+  "Sick": "مرضية",
+  "Emergency": "اضطرارية",
+  "Unpaid": "بدون راتب",
+  "Other": "أخرى"
+ },
+ "LeaveStatus": {
+  "Pending": "بانتظار الاعتماد",
+  "Approved": "معتمدة",
+  "Rejected": "مرفوضة",
+  "Cancelled": "ملغاة"
+ },
+ "AttachmentOwnerType": {
+  "Employee": "موظف",
+  "Project": "مشروع",
+  "Task": "مهمة",
+  "Client": "عميل",
+  "SupportTicket": "تذكرة دعم",
+  "Meeting": "اجتماع",
+  "Asset": "أصل تقني"
+ },
+ "NotificationType": {
+  "TaskAssigned": "إسناد مهمة",
+  "TaskReassigned": "إعادة إسناد",
+  "DeadlineApproaching": "اقتراب الموعد",
+  "TaskOverdue": "مهمة متأخرة",
+  "TaskSubmittedForReview": "طلب مراجعة",
+  "TaskApproved": "اعتماد مهمة",
+  "TaskRejected": "رفض مهمة",
+  "NewComment": "تعليق جديد",
+  "Mention": "إشارة لك",
+  "ProjectAssignment": "إضافة لمشروع",
+  "MeetingScheduled": "اجتماع جديد",
+  "MeetingUpdated": "تحديث اجتماع",
+  "TicketAssigned": "إسناد تذكرة",
+  "TicketUpdated": "تحديث تذكرة",
+  "LeaveDecision": "قرار إجازة",
+  "TimesheetDecision": "قرار سجل الوقت",
+  "TaskReadyForTesting": "جاهزة للاختبار",
+  "TaskCompleted": "اكتمال مهمة",
+  "LeaveRequested": "طلب إجازة",
+  "TimesheetSubmitted": "سجل وقت للاعتماد",
+  "TicketSlaBreached": "تجاوز وقت الخدمة",
+  "MeetingReminder": "تذكير باجتماع",
+  "General": "عام"
+ },
+ "ReportKind": {
+  "EmployeePerformance": "أداء الموظفين",
+  "TaskCompletion": "إنجاز المهام",
+  "ProjectPerformance": "أداء المشاريع",
+  "Attendance": "الحضور",
+  "TimeTracking": "تتبع الوقت",
+  "DepartmentWorkload": "عبء العمل بالأقسام",
+  "SupportTickets": "تذاكر الدعم",
+  "ItAssets": "الأصول التقنية"
+ }
+}

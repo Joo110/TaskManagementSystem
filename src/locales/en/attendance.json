@@ -1,0 +1,68 @@
+{
+ "title": "Attendance",
+ "subtitle": "Check in and out, and follow working hours and late arrivals.",
+ "empty": "No attendance records",
+ "openSession": "Checked in",
+ "noEmployeeProfile": "Your account isn't linked to an employee profile, so attendance can't be recorded.",
+ "today": {
+  "title": "Today",
+  "since": "Since {{time}}",
+  "completed": "From {{from}} to {{to}}",
+  "notCheckedIn": "You haven't checked in yet",
+  "notCheckedInHint": "Check in when you start your day.",
+  "checkIn": "Check in",
+  "checkOut": "Check out",
+  "notes": "Note (optional)",
+  "late": "{{duration}} late",
+  "early": "Left {{duration}} early",
+  "recordedNotes": "Note: {{notes}}"
+ },
+ "tabs": {
+  "myHistory": "My attendance",
+  "records": "Attendance records",
+  "daily": "Daily report",
+  "monthly": "Monthly report"
+ },
+ "fields": {
+  "date": "Date",
+  "employee": "Employee",
+  "checkIn": "Check-in",
+  "checkOut": "Check-out",
+  "worked": "Worked",
+  "late": "Late",
+  "early": "Early departure",
+  "status": "Status"
+ },
+ "filters": {
+  "anyEmployee": "Any employee",
+  "anyDepartment": "Any department"
+ },
+ "daily": {
+  "active": "Active employees",
+  "present": "Present",
+  "late": "Late",
+  "notCheckedIn": "Not checked in",
+  "onLeave": "On leave",
+  "records": "Today's records"
+ },
+ "monthly": {
+  "month": "Month",
+  "workingDays": "Working days this month: {{count}}",
+  "present": "Days present",
+  "late": "Late arrivals",
+  "early": "Early departures",
+  "hours": "Hours",
+  "leave": "Leave days"
+ },
+ "correction": {
+  "title": "Correct attendance record",
+  "description": "Correct the record of {{name}}. You can't correct your own record.",
+  "reason": "Reason for correction",
+  "audited": "Every correction is written to the audit trail."
+ },
+ "messages": {
+  "checkedIn": "Checked in — have a great day",
+  "checkedOut": "Checked out — thanks for your work today",
+  "corrected": "Record corrected"
+ }
+}

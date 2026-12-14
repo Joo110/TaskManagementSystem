@@ -1,0 +1,46 @@
+{
+ "title": "Departments",
+ "subtitle": "Company structure, department managers and performance.",
+ "create": "Add department",
+ "createTitle": "New department",
+ "editTitle": "Edit department",
+ "searchPlaceholder": "Search departments",
+ "empty": "No departments",
+ "emptyHint": "Add your company's departments to organize people and teams.",
+ "noDescription": "No description",
+ "noManager": "No manager assigned",
+ "statusChanged": "Department status updated",
+ "createdOn": "Created {{date}}",
+ "noEmployees": "No employees in this department",
+ "noTeams": "No teams in this department",
+ "noProjects": "No projects for this department",
+ "projectsHint": "Only projects you are allowed to see are listed.",
+ "deactivateTitle": "Deactivate department",
+ "deactivateConfirm": "Deactivate {{name}}? Departments with open projects can't be deactivated.",
+ "fields": {
+  "name": "Department name",
+  "description": "Description",
+  "manager": "Department manager"
+ },
+ "stats": {
+  "employees": "Employees",
+  "teams": "Teams",
+  "projects": "Active projects"
+ },
+ "tabs": {
+  "employees": "Employees",
+  "teams": "Teams",
+  "projects": "Projects",
+  "performance": "Performance"
+ },
+ "performance": {
+  "completed": "Tasks completed in period",
+  "onTime": "On-time completion",
+  "open": "Open tasks",
+  "overdue": "Overdue tasks",
+  "hours": "Hours logged",
+  "activeEmployees": "Active employees",
+  "activeProjects": "Active projects",
+  "completedProjects": "Completed projects"
+ }
+}

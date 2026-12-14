@@ -1,0 +1,68 @@
+{
+ "title": "الحضور والانصراف",
+ "subtitle": "سجّل حضورك وانصرافك وتابع ساعات العمل والتأخير.",
+ "empty": "لا توجد سجلات حضور",
+ "openSession": "داخل الدوام",
+ "noEmployeeProfile": "حسابك غير مرتبط بملف موظف، لذلك لا يمكن تسجيل الحضور.",
+ "today": {
+  "title": "دوام اليوم",
+  "since": "من الساعة {{time}}",
+  "completed": "من {{from}} إلى {{to}}",
+  "notCheckedIn": "ما سجّلت حضورك للحين",
+  "notCheckedInHint": "سجّل حضورك أول ما تبدأ دوامك.",
+  "checkIn": "تسجيل الحضور",
+  "checkOut": "تسجيل الانصراف",
+  "notes": "ملاحظة (اختياري)",
+  "late": "تأخير {{duration}}",
+  "early": "انصراف مبكر {{duration}}",
+  "recordedNotes": "ملاحظة: {{notes}}"
+ },
+ "tabs": {
+  "myHistory": "سجل حضوري",
+  "records": "سجلات الحضور",
+  "daily": "التقرير اليومي",
+  "monthly": "التقرير الشهري"
+ },
+ "fields": {
+  "date": "التاريخ",
+  "employee": "الموظف",
+  "checkIn": "الحضور",
+  "checkOut": "الانصراف",
+  "worked": "مدة العمل",
+  "late": "التأخير",
+  "early": "الانصراف المبكر",
+  "status": "الحالة"
+ },
+ "filters": {
+  "anyEmployee": "كل الموظفين",
+  "anyDepartment": "كل الأقسام"
+ },
+ "daily": {
+  "active": "الموظفون النشطون",
+  "present": "حاضرون",
+  "late": "متأخرون",
+  "notCheckedIn": "لم يسجّلوا",
+  "onLeave": "في إجازة",
+  "records": "سجلات اليوم"
+ },
+ "monthly": {
+  "month": "الشهر",
+  "workingDays": "أيام العمل في الشهر: {{count}}",
+  "present": "أيام الحضور",
+  "late": "التأخير",
+  "early": "الانصراف المبكر",
+  "hours": "الساعات",
+  "leave": "الإجازات"
+ },
+ "correction": {
+  "title": "تصحيح سجل الحضور",
+  "description": "تصحيح سجل {{name}}. لا يمكن تصحيح سجلك الشخصي.",
+  "reason": "سبب التصحيح",
+  "audited": "كل تصحيح يُسجّل في سجل التدقيق."
+ },
+ "messages": {
+  "checkedIn": "تم تسجيل حضورك، يومك سعيد",
+  "checkedOut": "تم تسجيل انصرافك، يعطيك العافية",
+  "corrected": "تم تصحيح السجل"
+ }
+}

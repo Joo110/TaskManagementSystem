@@ -1,0 +1,17 @@
+{
+  "kinds": {
+    "validation": "Please review the entered data", "unauthorized": "Your session ended, please sign in again", "forbidden": "You don't have permission for this action",
+    "notFound": "The requested item was not found", "conflict": "Data conflict", "business": "This action can't be completed", "rateLimited": "Too many requests",
+    "server": "A server error occurred", "network": "Can't reach the server", "timeout": "The request timed out", "canceled": "The request was canceled", "unknown": "Something went wrong"
+  },
+  "hints": {
+    "network": "Check your connection and that the server is running, then try again.", "timeout": "The server took too long to respond. Try again shortly.",
+    "rateLimited": "Wait a moment and try again.", "notFound": "It may have been removed or you may not have access to it.", "unknown": "Try again. If the problem continues, contact IT support."
+  },
+  "conflictHint": "Someone else changed this record. Refresh the page and try again.",
+  "reference": "Support reference: {{id}}",
+  "notFound": { "title": "Page not found", "description": "The link you followed is incorrect or the page has moved." },
+  "forbidden": { "title": "Access denied", "description": "This page isn't available for your account. Contact your administrator if you need it." },
+  "unexpected": { "title": "Something went wrong", "description": "We couldn't display this page. Reload, and contact IT support if it keeps happening." },
+  "backHome": "Back to home", "reload": "Reload page"
+}

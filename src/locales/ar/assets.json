@@ -1,0 +1,123 @@
+{
+ "title": "الشبكات والأصول التقنية",
+ "subtitle": "أجهزة الشبكة والخوادم والأجهزة المكتبية وصيانتها وضماناتها.",
+ "create": "تسجيل أصل",
+ "createTitle": "تسجيل أصل تقني",
+ "editTitle": "تعديل الأصل",
+ "searchPlaceholder": "ابحث بالاسم أو الرقم التسلسلي أو IP",
+ "empty": "لا توجد أصول",
+ "emptyHint": "سجّل أجهزة الشبكة والخوادم والأجهزة المكتبية لمتابعتها.",
+ "emptyMine": "ما فيه أصول مسندة لك.",
+ "unassigned": "غير مسند",
+ "noHistory": "لا يوجد سجل",
+ "changeStatus": "تغيير الحالة",
+ "statusTo": "تغيير الحالة إلى «{{status}}».",
+ "assign": "الإسناد",
+ "assignHint": "أسند الجهاز لموظف أو قسم، أو اتركهما فارغين لإلغاء الإسناد.",
+ "unassignHint": "اتركه فارغ لإرجاع الجهاز للمخزون.",
+ "warrantyActive": "الضمان ساري",
+ "warrantyExpired": "الضمان منتهي",
+ "stats": {
+  "total": "إجمالي الأصول",
+  "inUse": "قيد الاستخدام",
+  "maintenance": "تحت الصيانة",
+  "warranty": "ضمان ينتهي خلال 90 يوم"
+ },
+ "fields": {
+  "name": "اسم الأصل",
+  "type": "النوع",
+  "serialNumber": "الرقم التسلسلي",
+  "manufacturer": "الشركة المصنعة",
+  "model": "الطراز",
+  "ipAddress": "عنوان IP",
+  "macAddress": "عنوان MAC",
+  "location": "الموقع",
+  "assignedTo": "مسند إلى",
+  "department": "القسم",
+  "status": "الحالة",
+  "warranty": "الضمان",
+  "purchaseDate": "تاريخ الشراء",
+  "warrantyExpiresOn": "انتهاء الضمان",
+  "purchaseCost": "تكلفة الشراء",
+  "notes": "ملاحظات"
+ },
+ "filters": {
+  "anyType": "كل الأنواع",
+  "warrantyExpiring": "ضمان قارب على الانتهاء"
+ },
+ "form": {
+  "identity": "بيانات الجهاز",
+  "identityHint": "الاسم والنوع والمصنع والموقع.",
+  "serialHint": "يكون فريد لكل جهاز.",
+  "locationPlaceholder": "مثال: غرفة الخوادم - الدور الثاني",
+  "network": "بيانات الشبكة",
+  "networkHint": "تظهر فقط لمن لديه صلاحية.",
+  "purchase": "الشراء والضمان",
+  "purchaseHint": "لمتابعة انتهاء الضمان والتكاليف."
+ },
+ "tabs": {
+  "overview": "نظرة عامة",
+  "maintenance": "الصيانة",
+  "history": "السجل",
+  "credentials": "بيانات الدخول",
+  "documents": "المستندات"
+ },
+ "sections": {
+  "device": "بيانات الجهاز",
+  "assignment": "الإسناد",
+  "purchase": "الشراء والضمان"
+ },
+ "maintenance": {
+  "schedule": "جدول الصيانة",
+  "history": "سجل الصيانة",
+  "add": "جدولة صيانة",
+  "noUpcoming": "لا توجد صيانة مجدولة",
+  "noHistory": "لا يوجد سجل صيانة",
+  "scheduledFor": "موعدها {{time}}",
+  "start": "بدء",
+  "complete": "إنهاء الصيانة",
+  "cancel": "إلغاء الصيانة",
+  "cancelConfirm": "إلغاء موعد الصيانة هذا؟",
+  "type": "نوع الصيانة",
+  "when": "الموعد",
+  "description": "الوصف",
+  "performedBy": "المنفّذ",
+  "vendor": "المورد",
+  "resolution": "ما تم إنجازه",
+  "cost": "التكلفة"
+ },
+ "credentials": {
+  "title": "بيانات دخول الجهاز",
+  "hint": "مشفّرة في الخادم ولا تُخزّن في المتصفح.",
+  "audit": "كل عملية كشف لبيانات الدخول تُسجّل باسمك في سجل التدقيق.",
+  "stored": "توجد بيانات مخزّنة",
+  "none": "لا توجد بيانات مخزّنة",
+  "revealed": "بيانات الدخول",
+  "copy": "نسخ",
+  "copied": "تم النسخ",
+  "copyFailed": "تعذّر النسخ",
+  "autoHide": "تختفي تلقائياً خلال 30 ثانية.",
+  "reveal": "كشف بيانات الدخول",
+  "revealConfirm": "بيتم تسجيل عملية الكشف في سجل التدقيق. متأكد؟",
+  "replace": "استبدال بيانات الدخول",
+  "set": "حفظ بيانات الدخول",
+  "clear": "مسح بيانات الدخول",
+  "clearConfirm": "مسح بيانات الدخول المخزّنة لهذا الجهاز؟",
+  "encrypted": "تُشفّر القيمة قبل حفظها.",
+  "placeholder": "مثال: admin / ••••••"
+ },
+ "validation": {
+  "ip": "عنوان IP غير صحيح",
+  "mac": "عنوان MAC لازم يكون بصيغة AA:BB:CC:DD:EE:FF",
+  "warranty": "انتهاء الضمان لازم يكون بعد تاريخ الشراء"
+ },
+ "messages": {
+  "assigned": "تم تحديث الإسناد",
+  "statusChanged": "تم تحديث الحالة",
+  "credentialsSaved": "تم تحديث بيانات الدخول",
+  "maintenanceScheduled": "تمت جدولة الصيانة",
+  "maintenanceStarted": "بدأت الصيانة",
+  "maintenanceCompleted": "اكتملت الصيانة",
+  "maintenanceCancelled": "أُلغيت الصيانة"
+ }
+}

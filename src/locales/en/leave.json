@@ -1,0 +1,69 @@
+{
+ "title": "Leave requests",
+ "subtitle": "Request leave and follow approvals and balances.",
+ "new": "Request leave",
+ "newHint": "Working days are calculated from the company calendar.",
+ "submit": "Submit request",
+ "reasonHint": "Briefly explain the reason.",
+ "empty": "No leave requests",
+ "emptyApprovals": "Nothing awaiting your approval",
+ "daysCount": "{{count}} days",
+ "details": "Request details",
+ "review": "Decision",
+ "awaitingReview": "Awaiting a manager's decision.",
+ "cancelRequest": "Cancel request",
+ "cancelConfirm": "Cancel this leave request? Approved leave returns to the balance.",
+ "tabs": {
+  "mine": "My requests",
+  "approvals": "Awaiting my approval",
+  "all": "All requests",
+  "team": "My team's requests",
+  "balances": "Balances"
+ },
+ "fields": {
+  "employee": "Employee",
+  "type": "Leave type",
+  "period": "Period",
+  "startDate": "From",
+  "endDate": "To",
+  "days": "Working days",
+  "status": "Status",
+  "submittedAt": "Submitted",
+  "reason": "Reason",
+  "reviewer": "Reviewer",
+  "reviewedAt": "Decided",
+  "feedback": "Manager feedback"
+ },
+ "filters": {
+  "anyEmployee": "Any employee",
+  "anyType": "Any type"
+ },
+ "decision": {
+  "approveTitle": "Approve leave request",
+  "rejectTitle": "Reject leave request",
+  "summary": "{{name}} · {{type}} from {{from}} to {{to}} ({{days}} days)",
+  "feedback": "Feedback",
+  "approveHint": "Optional; shown to the employee.",
+  "rejectHint": "Required; explain the decision to the employee."
+ },
+ "balances": {
+  "title": "Leave balances",
+  "mine": "My balances",
+  "employee": "Employee balances",
+  "hint": "Remaining after approved leave, including pending requests.",
+  "year": "Year",
+  "empty": "No balances for this year",
+  "breakdown": "Used {{used}} · Pending {{pending}}",
+  "edit": "Edit entitlement",
+  "entitled": "Entitled days",
+  "entitledHint": "0 to 365 days.",
+  "manageFor": "Manage balances for:"
+ },
+ "messages": {
+  "submitted": "Leave request submitted",
+  "approved": "Request approved",
+  "rejected": "Request rejected",
+  "cancelled": "Request cancelled",
+  "balanceSaved": "Balance saved"
+ }
+}
