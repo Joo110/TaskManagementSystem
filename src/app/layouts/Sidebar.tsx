@@ -95,8 +95,14 @@ export const Sidebar = () => {
   const CollapseIcon = collapsed ? PanelLeftOpen : PanelLeftClose
   return (
     <aside className={cn('sticky top-0 hidden h-dvh shrink-0 flex-col border-e border-border bg-sidebar transition-[width] duration-200 lg:flex', collapsed ? 'w-[4.5rem]' : 'w-64')}>
-      <div className={cn('flex h-16 items-center border-b border-border', collapsed ? 'justify-center px-2' : 'px-5')}>
-        <BrandMark compact={collapsed} />
+      <div className={cn('flex h-16 items-center border-b border-border', collapsed ? 'justify-center px-2' : 'gap-3 px-5')}>
+        <BrandMark compact />
+        {!collapsed && (
+          <div className="flex min-w-0 flex-col leading-tight">
+            <span className="truncate text-base font-bold text-foreground">{t('company')}</span>
+            <span className="truncate text-xs text-subtle">{t('subtitle')}</span>
+          </div>
+        )}
       </div>
       <SidebarContent collapsed={collapsed} />
       <div className={cn('border-t border-border p-3', collapsed && 'flex justify-center')}>

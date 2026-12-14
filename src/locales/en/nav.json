@@ -1,5 +1,7 @@
 {
   "main": "Main navigation",
+  "company": "Al-Hedaya Group",
+  "subtitle": "Company management · IT & Networks",
   "groups": { "overview": "Overview", "organization": "Organization", "work": "Work & projects", "people": "People", "it": "IT support", "system": "System" },
   "items": {
     "dashboard": "Dashboard", "reports": "Reports", "employees": "Employees", "departments": "Departments", "teams": "Teams", "roles": "Roles & permissions",
